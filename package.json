@@ -1,0 +1,62 @@
+{
+  "name": "convex-all-gas-hackathon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:node": "node scripts/check-node-version.mjs",
+    "predev": "npm run check:node",
+    "dev": "vinext dev",
+    "prebuild": "npm run check:node",
+    "build": "vinext build",
+    "prestart": "npm run check:node",
+    "start": "vinext start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "npm run lint:ox && npm run lint:eslint",
+    "lint:ox": "oxlint .",
+    "lint:eslint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@agentmail/convex": "^0.1.0",
+    "@convex-dev/auth": "2.0.0-alpha.1",
+    "@firecrawl/firecrawl-convex": "^0.1.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "convex": "^1.45.0",
+    "next": "^16.3.3",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@cloudflare/workers-types": "4.20260515.1",
+    "@convex-dev/eslint-plugin": "^4.0.0",
+    "@edge-runtime/vm": "^5.0.0",
+    "@openai/sites-vite-plugin": "^0.1.0 || ^0.2.0",
+    "@oxlint/plugins": "^1.80.0",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "convex-test": "^0.0.56",
+    "eslint": "9.39.4",
+    "eslint-config-next": "^16.3.3",
+    "oxfmt": "^0.65.0",
+    "oxlint": "^1.80.0",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "1.0.0-beta.3",
+    "vite": "8.0.13",
+    "vitest": "^4.1.11",
+    "wrangler": "4.92.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

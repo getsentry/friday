@@ -1,0 +1,32 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "semi": true,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "ignorePatterns": [
+    ".agent/**",
+    ".agents/**",
+    ".claude/**",
+    ".codex/**",
+    ".continue/**",
+    ".convex/**",
+    ".cursor/**",
+    ".gemini/**",
+    ".next/**",
+    ".openai/**",
+    ".opencode/**",
+    ".pi/**",
+    ".roo/**",
+    ".vinext/**",
+    ".windsurf/**",
+    ".wrangler/**",
+    "build/**",
+    "convex/_generated/**",
+    "dist/**",
+    "node_modules/**",
+    "out/**",
+    "package-lock.json",
+    "tools/oxlint/anti-slop/**"
+  ]
+}
