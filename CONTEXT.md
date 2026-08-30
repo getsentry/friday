@@ -1,7 +1,7 @@
-# Event operations
+# Friday event planning
 
-This context describes how the Slack event operator understands a request and
-moves it toward a confirmed event.
+This context describes how Friday understands a Slack request and moves it
+toward a confirmed event.
 
 ## Language
 

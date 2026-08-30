@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'All Gas Workshop',
-  description: 'A Convex-backed workshop for the 2026 All Gas Hackathon build.',
+  title: 'Friday',
+  description: 'Friday turns an informal Slack request into a confirmed group plan.',
 };
 
 export default function RootLayout({

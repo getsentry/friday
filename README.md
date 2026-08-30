@@ -1,4 +1,8 @@
-# Convex All Gas Hackathon
+# Friday
+
+Mention `@friday` with an informal request in Slack. Friday researches current
+options, keeps the decision moving, coordinates with vendors when needed, and
+records the confirmed plan in Convex.
 
 This repository is the build workspace for the 2026 Convex All Gas Hackathon.
 The frontend uses ChatGPT Sites. Convex owns durable data, backend functions,

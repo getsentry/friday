@@ -1,4 +1,4 @@
-# Slack event operator specification
+# Friday product specification
 
 Status: draft for the first working pilot
 
@@ -98,7 +98,7 @@ time window first.
 
 ### One-off event
 
-1. A person mentions the bot in a Slack channel.
+1. A person mentions `@friday` in a Slack channel.
 2. The agent extracts the event intent and saves the Slack thread as the event
    home.
 3. It fills safe gaps with working assumptions and asks only about a blocking
@@ -365,7 +365,8 @@ phase or mark a booking confirmed without evidence.
 
 ## Agent loop
 
-The eve root agent is an event operator, not an unrestricted assistant.
+The eve root agent advances one Friday event at a time. It is not an
+unrestricted assistant.
 
 For each turn it:
 

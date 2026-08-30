@@ -1,10 +1,10 @@
-# Slack event operator: product and hackathon assessment
+# Friday: product and hackathon assessment
 
 ## Conclusion
 
-This is worth building. The product is a Slack-native operator that turns an
-informal group plan into a booked, confirmed event. It handles both one-off
-requests and recurring commitments through the same event lifecycle.
+This is worth building. Friday turns an informal Slack plan into a booked,
+confirmed event. It handles one-off requests and recurring commitments through
+the same event lifecycle.
 
 The unit is a commitment found in conversation:
 
@@ -170,13 +170,13 @@ events, and owns the whole event lifecycle.
 
 Our product should own the layer before and after that workflow:
 
-| Reserved's stated workflow           | Slack event operator                                                                         |
+| Reserved's stated workflow           | Friday                                                                                       |
 | ------------------------------------ | -------------------------------------------------------------------------------------------- |
 | A person runs `/create-event`        | The agent turns a Slack request into a one-off event or recurring program                    |
 | Finds restaurants and private dining | Plans restaurants, activities, team events, and client events                                |
 | Organizes outreach and proposals     | Drives the event through constraints, decision, approval, confirmation, calendar, and report |
 | Event-specific constraints           | Persistent team memory, budget policy, and learned preferences                               |
-| Venue booking workflow               | Event operator that can use web booking, vendor email, or human handoff                      |
+| Venue booking workflow               | Friday can use web booking, vendor email, or human handoff                                   |
 
 That difference is meaningful only if both entry paths use the same product.
 The bot must complete an ad hoc dinner without setup ceremony and later wake

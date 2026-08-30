@@ -12,5 +12,5 @@ export const { startSignIn, startAutofillSignIn, finishSignUp, finishSignIn } =
     usernameComponent: components.authUsername,
     rpId: env.AUTH_RP_ID,
     origin: env.AUTH_ORIGIN,
-    rpName: 'All Gas Workshop',
+    rpName: 'Friday',
   }).attachUserCallbacks({ createUser: internal.users.createUser });

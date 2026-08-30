@@ -71,12 +71,11 @@ function FoundationHero(props: FoundationHeroProps) {
   return (
     <section className="hero">
       <div className="hero-copy">
-        <p className="eyebrow">Convex All Gas Hackathon · 2026</p>
-        <h1>The workshop is ready. Now we pick the problem.</h1>
+        <p className="eyebrow">Friday · Convex All Gas Hackathon</p>
+        <h1>One Slack message becomes a confirmed plan.</h1>
         <p className="lede">
-          A clean ChatGPT Site and a reactive Convex backend are in place. The sponsor packages and
-          configuration seams are ready. The next commit should turn this foundation into an
-          everyday tool someone would use this week.
+          Tell @friday what the group wants. It records the constraints, researches current options,
+          keeps approvals and vendor replies moving, and stores booking evidence in Convex.
         </p>
         <div className="actions">
           <button

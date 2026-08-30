@@ -1,10 +1,10 @@
 # Hackathon log
 
-- **Project:** Convex All Gas Hackathon
+- **Project:** Friday
 - **Event:** Convex All Gas Hackathon
-- **What it does:** Models informal Slack event requests as durable plans with sourced constraints, research, exact approval, and booking evidence.
+- **What it does:** Turns informal Slack requests into durable plans with sourced constraints, research, exact approval, and booking evidence.
 - **Live app:** not deployed
-- **Repo:** none
+- **Repo:** https://github.com/getsentry/friday
 - **Frontend:** Codex Sites
 - **Convex deployment:** https://fabulous-fly-727.convex.cloud
 - **Components:** @agentmail/convex, @convex-dev/auth
@@ -12,7 +12,7 @@
 - **Auth:** Convex Auth
 - **AI models:** none
 - **Started:** 2026-08-26T01:47:56Z
-- **Last updated:** 2026-08-28T18:11:42Z
+- **Last updated:** 2026-08-30T02:47:23Z
 
 ## Log
 
@@ -41,11 +41,12 @@ isolation, validation, and unauthenticated access
 
 ### 2026-08-28 - working tree
 
-Defined the Slack event operator and shipped its first durable Convex lifecycle.
+Defined Friday's Slack planning workflow and shipped its first durable Convex
+lifecycle.
 The backend ingests a normalized Slack request idempotently, records sourced
 constraints and candidate evidence, controls vendor inquiry and exact organizer
 approval, stores booking evidence, and writes one typed log entry per revision
-(`docs/product/slack-event-operator-spec.md`, `convex/schema.ts`,
+(`docs/product/friday-spec.md`, `convex/schema.ts`,
 `convex/events.ts`, `convex/event*.ts`).
 
 Added 28 event lifecycle tests and split the event code into focused modules.
